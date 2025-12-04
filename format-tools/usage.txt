@@ -1,0 +1,4 @@
+python universal/convert.py samples/devices.json output.yaml
+python universal/convert.py samples/devices.yaml output.json
+python universal/convert.py samples/devices.xml output.json
+

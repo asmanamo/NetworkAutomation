@@ -1,0 +1,21 @@
+<devices>
+  <device>
+    <name>edge-rtr-1</name>
+    <ip>10.0.0.1</ip>
+    <role>edge</role>
+    <vendor>cisco</vendor>
+  </device>
+  <device>
+    <name>core-sw-1</name>
+    <ip>10.0.1.10</ip>
+    <role>core</role>
+    <vendor>cisco</vendor>
+  </device>
+  <device>
+    <name>fw-1</name>
+    <ip>10.0.2.5</ip>
+    <role>firewall</role>
+    <vendor>paloalto</vendor>
+  </device>
+</devices>
+
